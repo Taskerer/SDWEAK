@@ -43,8 +43,8 @@ fi
 
 # Checksum validation
 declare -A CHECKSUMS=(
-    ["./assets/gamescope-3.16.30.1-2-SDWEAK.pkg.tar.zst"]="7901e0682807d3c48625ee730980201cc3524c7495fe368bfb5db7b23ef7470e"
-    ["./assets/vulkan-radeon-26.2.0.steamos_26.05-SDWEAK.pkg.tar.zst"]="235006f3c3e13e5a156eab74f01d81ccde961c8afe6479bacd7dbf3eec52ed0e"
+    ["./assets/gamescope-3.16.30.2-2-SDWEAK.pkg.tar.zst"]="200ae269aa15685d7dd6da06105ffaaf7a10a3cdc2996ff544261a3bd05e665d"
+    ["./assets/vulkan-radeon-26.2.0.steamos_26.05-SDWEAK.pkg.tar.zst"]="c2005265b9be6d28347da8d9d6fe1c9ed443860cdb55ecb7c061555d2a6cf16a"
 )
 for f in "${!CHECKSUMS[@]}"; do
     [[ -f "$f" ]]                                                  || die "$(print_text integrity_fail)" 10
@@ -139,15 +139,15 @@ frametime_fix() {
         case "${answer,,}" in
             y)
                 yellow_msg "$(print_text frametime_fix_install)"
-                sudo pacman -U --noconfirm ./assets/gamescope-3.16.30.1-2-SDWEAK.pkg.tar.zst >> "$LOG_FILE" 2>&1
+                sudo pacman -U --noconfirm ./assets/gamescope-3.16.30.2-2-SDWEAK.pkg.tar.zst >> "$LOG_FILE" 2>&1
                 sudo pacman -U --noconfirm ./assets/vulkan-radeon-26.2.0.steamos_26.05-SDWEAK.pkg.tar.zst >> "$LOG_FILE" 2>&1
                 log "FRAMETIME FIX: custom gamescope/vulkan-radeon packages installed"
                 green_msg "$(print_text frametime_fix_success)"
                 return ;;
             n|"")
                 green_msg "$(print_text skip)"
-                sudo pacman -U --noconfirm https://steamdeck-packages.steamos.cloud/archlinux-mirror/jupiter-3.9/os/x86_64/vulkan-radeon-26.2.0_devel.222147.steamos_26.05.19-1-x86_64.pkg.tar.zst >> "$LOG_FILE" 2>&1
-                sudo pacman -U --noconfirm https://steamdeck-packages.steamos.cloud/archlinux-mirror/jupiter-3.9/os/x86_64/gamescope-3.16.30.1-2-x86_64.pkg.tar.zst >> "$LOG_FILE" 2>&1
+                sudo pacman -S --noconfirm vulkan-radeon >> "$LOG_FILE" 2>&1
+                sudo pacman -S --noconfirm gamescope >> "$LOG_FILE" 2>&1
                 log "FRAMETIME FIX: stock packages kept"
                 return ;;
             *)

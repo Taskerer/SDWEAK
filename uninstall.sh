@@ -148,8 +148,8 @@ sudo rm -f /etc/default/grub.d/99-mitigations.cfg
 log_uninstall "MITIGATIONS: grub.d/99-mitigations.cfg removed"
 
 # Frametime fix (revert)
-sudo pacman -U --noconfirm https://steamdeck-packages.steamos.cloud/archlinux-mirror/jupiter-3.9/os/x86_64/vulkan-radeon-26.2.0_devel.222147.steamos_26.05.19-1-x86_64.pkg.tar.zst >> "$UNINSTALL_LOG_FILE" 2>&1
-sudo pacman -U --noconfirm https://steamdeck-packages.steamos.cloud/archlinux-mirror/jupiter-3.9/os/x86_64/gamescope-3.16.30.1-2-x86_64.pkg.tar.zst >> "$UNINSTALL_LOG_FILE" 2>&1
+sudo pacman -S --noconfirm vulkan-radeon >> "$UNINSTALL_LOG_FILE" 2>&1
+sudo pacman -S --noconfirm gamescope >> "$UNINSTALL_LOG_FILE" 2>&1
 log_uninstall "FRAMETIME FIX: stock gamescope/vulkan-radeon packages restored"
 green_msg "$(print_text frametime_reverted)"
 

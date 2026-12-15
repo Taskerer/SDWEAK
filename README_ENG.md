@@ -76,7 +76,7 @@ If you encounter any problems — please let us know!
 
 If you like SDWEAK and want to support its development:
 
-- 💳 [Support via Tinkoff](https://www.tinkoff.ru/cf/8HHVDNi8VMS)
+- 💳 [Support via Tinkoff](https://t.tb.ru/pm_short/8HHVDNi8VMS)
 - 💬 For alternative payment methods — write to Telegram **[@noncatt](https://t.me/noncatt)**
 
 **Thank you for using SDWEAK!**

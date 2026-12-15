@@ -78,7 +78,7 @@
 
 Если вам нравится SDWEAK и вы хотите поддержать его развитие:
 
-- 💳 [Поддержать через Tinkoff](https://www.tinkoff.ru/cf/8HHVDNi8VMS)
+- 💳 [Поддержать через Tinkoff](https://t.tb.ru/pm_short/8HHVDNi8VMS)
 - 💬 Для альтернативных способов — пишите в Telegram **[@noncatt](https://t.me/noncatt)**
 
 **Спасибо за использование SDWEAK!**
